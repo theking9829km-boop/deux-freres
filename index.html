@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Les Deux Frères</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h1>Les Deux Frères</h1>
+<nav>
+<button onclick="showSection('men')">⌚ Montres Homme</button>
+<button onclick="showSection('women')">⌚ Montres Femme</button>
+<button onclick="showSection('accessories')">💎 Accessoires</button>
+<button onclick="showSection('sale')">🔥 Promotions</button>
+</nav>
+<p class="cart">🛒 Total: <span id="total">0</span> DA</p>
+</header>
+
+<section id="men" class="products active"></section>
+<section id="women" class="products"></section>
+<section id="accessories" class="products"></section>
+<section id="sale" class="products"></section>
+
+<script src="script.js"></script>
+</body>
+</html>
